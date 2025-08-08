@@ -1,0 +1,35 @@
+# Dependencias principales
+streamlit>=1.28.0
+streamlit-shadcn-ui>=0.1.0
+
+# Procesamiento de datos
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Visualizaciones
+plotly>=5.15.0
+scipy>=1.11.0
+
+# Configuración
+pyyaml>=6.0
+
+# UI Components adicionales
+streamlit-extras>=0.3.0
+
+# Utilidades
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# Desarrollo y testing (opcional)
+pytest>=7.4.0
+black>=23.7.0
+flake8>=6.0.0
+
+# Para exportación avanzada
+jinja2>=3.1.0
+weasyprint>=59.0  # Para PDF export (opcional)
+
+# Logging
+loguru>=0.7.0
